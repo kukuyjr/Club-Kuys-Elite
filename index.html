@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Kuys Elite | Entrenamiento Personalizado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Inter:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                        cursive: ['Great Vibes', 'cursive'],
+                    },
+                    colors: {
+                        elite: {
+                            black: '#050505',
+                            dark: '#0f0f0f',
+                            gray: '#1a1a1a',
+                            gold: '#D4AF37',
+                            goldhover: '#B5952F',
+                            white: '#ffffff',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #ffffff, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(5, 5, 5, 0.85), rgba(5, 5, 5, 0.98)), url('cabs.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            border-color: #D4AF37;
+            box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-elite-gold selection:text-black">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-elite-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <!-- Símbolo de la marca -->
+                    <img src="https://i.postimg.cc/k5NxzcQb/14BB38E1-0D3B-4B87-9872-0CA7D70C5BB9.jpg" alt="Kuys Elite Symbol" class="h-12 w-12 object-contain rounded-full border border-elite-gray">
+                    <div class="flex items-baseline gap-2 mt-1">
+                        <span class="font-cursive text-3xl md:text-4xl tracking-wide font-normal text-white">Kuys</span>
+                        <span class="font-heading font-bold text-lg md:text-xl tracking-[0.2em] text-elite-gold">ELITE</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#sobre-mi" class="hover:text-elite-gold transition-colors">Sobre Mí</a>
+                    <a href="#servicios" class="hover:text-elite-gold transition-colors">Servicios</a>
+                    <a href="#resultados" class="hover:text-elite-gold transition-colors">Resultados</a>
+                    <a href="https://wa.me/526442110034?text=Hola!%20Vi%20la%20página%20de%20Kuys%20Elite.%20Me%20interesa%20agendar%20mi%20primera%20sesión%20y%20recibir%20más%20información.%20¿Me%20podrías%20ayudar?" target="_blank" class="bg-elite-gold text-black px-6 py-2 rounded-sm font-bold uppercase tracking-wide hover:bg-elite-goldhover transition-all">
+                        Agendar Ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center hero-bg">
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+            <span class="text-elite-gold font-bold tracking-[0.2em] uppercase text-sm mb-4 block">Ciudad Obregón, Sonora</span>
+            <h1 class="font-heading font-extrabold text-5xl md:text-7xl leading-tight mb-6">
+                SUPERA TUS LÍMITES. <br>
+                <span class="text-gradient">FORJA TU DISCIPLINA.</span>
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                Entrenamiento de alto rendimiento adaptado a tu nivel. No solo entrenamos tu cuerpo, transformamos tu mentalidad para que superes tus propios límites.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/526442110034?text=Hola!%20Vi%20la%20página%20de%20Kuys%20Elite.%20Me%20interesa%20agendar%20mi%20primera%20sesión%20y%20recibir%20más%20información.%20¿Me%20podrías%20ayudar?" target="_blank" class="bg-elite-gold text-black px-8 py-4 rounded-sm font-bold uppercase tracking-wide flex items-center justify-center gap-2 hover:bg-elite-goldhover hover:scale-105 transition-all">
+                    <i data-lucide="calendar"></i>
+                    Agenda tu entrenamiento
+                </a>
+                <a href="#servicios" class="border border-white/30 text-white px-8 py-4 rounded-sm font-bold uppercase tracking-wide flex items-center justify-center gap-2 hover:border-white hover:bg-white/5 transition-all">
+                    Ver Servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí / Autoridad -->
+    <section id="sobre-mi" class="py-24 bg-elite-black border-t border-elite-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-elite-gold to-yellow-600 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                    <img src="https://i.postimg.cc/fWvbT43c/EDC535AE-A483-4EE2-90B3-62CD4589B426.jpg" alt="Coach Kuys Elite" class="relative rounded-lg shadow-2xl w-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-500 z-10 border border-white/10">
+                    <!-- Badge superpuesto -->
+                    <div class="absolute -bottom-6 -right-6 bg-elite-dark border border-elite-gold p-4 rounded-lg shadow-xl z-20 hidden md:block">
+                        <p class="font-heading font-bold text-xl text-white">100%</p>
+                        <p class="text-elite-gold text-sm uppercase tracking-wider">Compromiso</p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="font-heading font-bold text-3xl md:text-5xl mb-6 uppercase">TU META ES MI OBJETIVO. <br><span class="text-elite-gold">ENTRENEMOS CON PROPÓSITO.</span></h2>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        Sé lo que se siente querer dar el siguiente paso y no saber cómo. Soy <strong>José Roberto Martínez Acosta</strong>, pero puedes llamarme <strong>“Kukuy”</strong>. Mi metodología nace desde la experiencia en el juego a nivel competitivo y profesional, y hoy se traduce en un sistema que funciona para todos.
+                    </p>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        En <strong>Kuys Elite</strong> no solo buscamos un cambio físico o que encestes una canasta; buscamos que superes tus propios límites. Combinamos técnica real, acondicionamiento físico de alto nivel y la mentalidad necesaria para que los resultados se noten <strong>en la cancha y en el espejo</strong>.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="border-l-2 border-elite-gold pl-4">
+                            <h4 class="font-bold text-xl mb-1">Mentalidad</h4>
+                            <p class="text-sm text-gray-500">Forjamos disciplina de hierro.</p>
+                        </div>
+                        <div class="border-l-2 border-elite-gold pl-4">
+                            <h4 class="font-bold text-xl mb-1">Resultados</h4>
+                            <p class="text-sm text-gray-500">En la cancha y en el espejo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería / Dinamismo -->
+    <section class="py-12 bg-elite-dark border-t border-b border-elite-gray overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-8 mb-16">
+                <!-- Imagen 1 -->
+                <div class="w-full md:w-1/2 flex flex-col group">
+                    <img src="https://i.postimg.cc/wBCfTDgK/IMG-6889.jpg" alt="Técnica en duela" class="w-full h-80 object-cover rounded-lg border border-white/5 opacity-80 group-hover:opacity-100 transition-opacity shadow-lg object-top">
+                    <p class="mt-4 text-center text-elite-gold font-bold uppercase tracking-widest text-sm transition-colors">Lleva tu técnica al límite.</p>
+                </div>
+                <!-- Imagen 2 -->
+                <div class="w-full md:w-1/2 flex flex-col group">
+                    <img src="https://i.postimg.cc/Xv5M8jvj/IMG-6891-2.jpg" alt="Sesión de Gym" class="w-full h-80 object-cover rounded-lg border border-white/5 opacity-80 group-hover:opacity-100 transition-opacity shadow-lg object-top">
+                    <p class="mt-4 text-center text-elite-gold font-bold uppercase tracking-widest text-sm transition-colors">Sesión personalizada en el gym</p>
+                </div>
+            </div>
+
+            <!-- Nuevo Carrusel tipo iPhone -->
+            <div class="flex flex-col items-center justify-center">
+                <div class="text-center mb-10">
+                    <h3 class="text-elite-gold font-bold uppercase tracking-[0.2em] text-sm">Experiencia Kuys Elite</h3>
+                    <h2 class="font-heading font-bold text-3xl md:text-4xl mt-2 uppercase">Entrenamiento en Acción</h2>
+                </div>
+
+                <!-- iPhone Frame -->
+                <div class="relative w-[300px] sm:w-[320px] h-[600px] sm:h-[650px] bg-black border-[12px] border-[#1a1a1a] rounded-[3rem] shadow-[0_20px_50px_rgba(0,0,0,0.5),0_0_30px_rgba(212,175,55,0.1)] ring-1 ring-white/10">
+                    
+                    <!-- Notch / Dynamic Island -->
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-7 bg-[#1a1a1a] rounded-b-2xl z-30 flex justify-center items-center gap-2">
+                        <div class="w-12 h-1.5 bg-black/40 rounded-full"></div>
+                        <div class="w-2 h-2 bg-black/40 rounded-full"></div>
+                    </div>
+
+                    <!-- Botones laterales simulados -->
+                    <div class="absolute top-24 -left-[14px] w-1 h-8 bg-[#1a1a1a] rounded-l-md"></div>
+                    <div class="absolute top-36 -left-[14px] w-1 h-12 bg-[#1a1a1a] rounded-l-md"></div>
+                    <div class="absolute top-52 -left-[14px] w-1 h-12 bg-[#1a1a1a] rounded-l-md"></div>
+                    <div class="absolute top-40 -right-[14px] w-1 h-16 bg-[#1a1a1a] rounded-r-md"></div>
+
+                    <!-- Screen -->
+                    <div class="relative w-full h-full rounded-[2.2rem] overflow-hidden bg-elite-black">
+                        <div id="phone-slider" class="flex w-full h-full transition-transform duration-700 ease-in-out">
+                            <img src="https://i.postimg.cc/KzhQNh9w/IMG-6904.jpg" class="w-full h-full object-cover shrink-0" alt="Acción Vertical 1">
+                            <img src="https://i.postimg.cc/mk8wBzbW/IMG-6901.jpg" class="w-full h-full object-cover shrink-0" alt="Acción Vertical 2">
+                            <img src="https://i.postimg.cc/nch2Tkkt/IMG-6900.jpg" class="w-full h-full object-cover shrink-0" alt="Acción Vertical 3">
+                            <img src="https://i.postimg.cc/Vk3FfcPZ/IMG-6899.jpg" class="w-full h-full object-cover shrink-0" alt="Acción Vertical 4">
+                            <img src="https://i.postimg.cc/bvk9dFz9/IMG-6903.jpg" class="w-full h-full object-cover shrink-0" alt="Acción Vertical 5">
+                            <img src="https://i.postimg.cc/kG1xL0yc/IMG-6902.jpg" class="w-full h-full object-cover shrink-0" alt="Acción Vertical 6">
+                        </div>
+
+                        <!-- Gradient for indicators -->
+                        <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-black/90 to-transparent pointer-events-none z-10"></div>
+
+                        <!-- Indicators -->
+                        <div class="absolute bottom-8 left-0 right-0 flex justify-center gap-2.5 z-20" id="phone-indicators">
+                            <button class="w-2 h-2 rounded-full bg-elite-gold scale-125 transition-all duration-300"></button>
+                            <button class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></button>
+                            <button class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></button>
+                            <button class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></button>
+                            <button class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></button>
+                            <button class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-24 bg-elite-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl mb-4 uppercase">NUESTROS <span class="text-elite-gold">PROGRAMAS</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg">Entrenamiento de élite para objetivos reales.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Servicio 1 -->
+                <div class="bg-elite-dark p-8 rounded-xl border border-white/10 card-hover flex flex-col">
+                    <div class="w-14 h-14 bg-elite-gold/10 rounded-full flex items-center justify-center mb-6">
+                        <img src="https://i.postimg.cc/k5NxzcQb/14BB38E1-0D3B-4B87-9872-0CA7D70C5BB9.jpg" class="w-8 h-8 rounded-full mix-blend-screen" alt="icon">
+                    </div>
+                    <h3 class="font-heading font-bold text-xl lg:text-2xl mb-3 leading-tight break-words">Básquetbol Élite</h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Mejora tu toma de decisiones (IQ), mecánica de tiro, manejo de balón y movimientos explosivos. Entrenamiento real para situaciones de juego reales.
+                    </p>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-300 flex-grow">
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Mecánica de tiro</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Manejo de balón (Handles)</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Lectura de juego</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Finalizaciones sobre contacto:</strong> Aprende a definir en la pintura sin miedo.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Defensa de pies rápidos</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Trabajo de pies (Footwork)</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Preparación pre-competitiva:</strong> Rutinas de calentamiento y tiro de alta intensidad.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>IQ de pase</span></li>
+                    </ul>
+                    <a href="https://wa.me/526442110034?text=Hola%20Coach%20Kukuy!%20Me%20interesa%20el%20programa%20de%20B%C3%A1squetbol%20%C3%89lite.%20%C2%BFMe%20podr%C3%ADas%20dar%20m%C3%A1s%20detalles?" target="_blank" class="block w-full text-center py-3 border border-elite-gold text-elite-gold font-bold uppercase text-xs tracking-widest hover:bg-elite-gold hover:text-black transition-all rounded-sm mt-4">
+                        Saber más
+                    </a>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="bg-elite-dark p-8 rounded-xl border border-white/10 card-hover relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 bg-elite-gold text-black text-xs font-bold px-3 py-1 rounded-bl-lg">MÁS POPULAR</div>
+                    <div class="w-14 h-14 bg-elite-gold/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="dumbbell" class="w-7 h-7 text-elite-gold"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl lg:text-2xl mb-3 leading-tight break-words">Acondicionamiento Físico</h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Desarrolla fuerza, explosividad y estética. Rutinas de gimnasio enfocadas en hipertrofia y rendimiento atlético. Construye un cuerpo de atleta.
+                    </p>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-300 flex-grow">
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Fuerza y Potencia</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Salto Vertical</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Estética Corporal</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Core de acero:</strong> Estabilidad y fuerza abdominal funcional.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Flexibilidad dinámica:</strong> Mejora tu rango de movimiento y evita rigidez.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Nutrición base:</strong> Consejos para potenciar tus entrenamientos con la comida.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Comunidad Motivadora</strong></span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Longevidad Articular:</strong> Fortalecemos tendones y ligamentos para que tus rodillas y espalda estén protegidas.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Fuerza Funcional:</strong> No solo es cargar pesas, es tener fuerza para cargar las bolsas del súper o subir escaleras sin cansarte.</span></li>
+                    </ul>
+                    <a href="https://wa.me/526442110034?text=Hola%20Coach%20Kukuy!%20Me%20interesa%20el%20programa%20de%20Acondicionamiento%20F%C3%ADsico.%20%C2%BFMe%20podr%C3%ADas%20ayudar%20a%20empezar?" target="_blank" class="block w-full text-center py-3 bg-elite-gold text-black font-bold uppercase text-xs tracking-widest hover:bg-elite-goldhover transition-all rounded-sm mt-4">
+                        Saber más
+                    </a>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="bg-elite-dark p-8 rounded-xl border border-white/10 card-hover flex flex-col">
+                    <div class="w-14 h-14 bg-elite-gold/10 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="zap" class="w-7 h-7 text-elite-gold"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl lg:text-2xl mb-3 leading-tight break-words">Modalidad Híbrida</h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        El paquete definitivo. Combinamos trabajo en duela con sesiones de pesas. La fórmula exacta para convertirte en un jugador dominante y completo.
+                    </p>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-300 flex-grow">
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Duela + Gym</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Prevención de lesiones</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span>Acompañamiento total</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Recuperación activa:</strong> Técnicas para reducir el dolor muscular tras entrenar.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Mentalidad de hierro:</strong> Superación de límites personales sesión tras sesión.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Optimización de tiempo:</strong> El entrenamiento más eficiente para gente ocupada.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Transferencia de fuerza:</strong> Traducimos el músculo del gym en potencia en la cancha.</span></li>
+                        <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-elite-gold shrink-0 mt-0.5"></i> <span><strong>Acceso prioritario:</strong> Atención directa para dudas sobre tu proceso.</span></li>
+                    </ul>
+                    <a href="https://wa.me/526442110034?text=Hola%20Coach%20Kukuy!%20Me%20interesa%20el%20Plan%20H%C3%ADbrido%20(Duela%20+%20Gym).%20Quiero%20llevar%20mi%20juego%20al%20siguiente%20nivel." target="_blank" class="block w-full text-center py-3 border border-elite-gold text-elite-gold font-bold uppercase text-xs tracking-widest hover:bg-elite-gold hover:text-black transition-all rounded-sm mt-4">
+                        Saber más
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios / Social Proof -->
+    <section id="resultados" class="py-20 bg-elite-dark border-t border-elite-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-heading font-bold text-3xl md:text-4xl mb-12">LO QUE DICEN LOS <span class="text-elite-gold">ATLETAS</span></h2>
+            
+            <!-- Cambiamos a grid de 2 columnas para balancear los 4 testimonios -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonio 1 -->
+                <div class="p-6 bg-elite-black rounded-lg border border-white/5 text-left">
+                    <div class="flex text-elite-gold mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">"Llevo meses entrenando con él y me ha encantado su forma de entrenar. Me ha ayudado a mejorar mi confianza en el momento de jugar, mi tiro de larga distancia y mi bote. También ha sido donde me he vuelto más atlético y explosivo, y me ha apoyado en todo momento en mis problemas que tienen que ver con mi deporte. Si quieres mejorar tu nivel deportivo, lo recomiendo mucho."</p>
+                    <p class="font-bold uppercase text-sm">- Gerardo Montelongo, 15 años</p>
+                </div>
+                <!-- Testimonio 2 -->
+                <div class="p-6 bg-elite-black rounded-lg border border-white/5 text-left">
+                    <div class="flex text-elite-gold mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">"Me sentía atorado con mi físico y cuando acudí con este programa llegué a cambiar mi físico e incluso hasta mi mentalidad."</p>
+                    <p class="font-bold uppercase text-sm">- Carlos Valadez, 21 años</p>
+                </div>
+                <!-- Testimonio 3 (Se removió el hidden md:block para que siempre se vea) -->
+                <div class="p-6 bg-elite-black rounded-lg border border-white/5 text-left">
+                    <div class="flex text-elite-gold mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">"Me encanta cómo he ido progresando con mi físico. Últimamente empecé a correr y, gracias al programa, he logrado bajar mis tiempos sin perder masa muscular."</p>
+                    <p class="font-bold uppercase text-sm">- Ana Sofía Beltrán, 22 años</p>
+                </div>
+                <!-- Testimonio 4 -->
+                <div class="p-6 bg-elite-black rounded-lg border border-white/5 text-left">
+                    <div class="flex text-elite-gold mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">"Me siento un hombre nuevo jajaja y agradecido de poder continuar con este programa, muy bueno y muy padre."</p>
+                    <p class="font-bold uppercase text-sm">- Luis Antonio Martínez, 19 años</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-elite-gold relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <h2 class="font-heading font-extrabold text-4xl md:text-5xl text-black mb-6 uppercase tracking-tight">¿Estás listo para invertir en tu talento?</h2>
+            <p class="text-black/80 text-xl mb-10 font-medium">Deja de entrenar sin rumbo. Agenda tu primera sesión y construyamos al atleta que quieres ser.</p>
+            <a href="https://wa.me/526442110034?text=Hola!%20Vi%20la%20página%20de%20Kuys%20Elite.%20Me%20interesa%20agendar%20mi%20primera%20sesión%20y%20recibir%20más%20información.%20¿Me%20podrías%20ayudar?" target="_blank" class="inline-flex items-center gap-3 bg-black text-white px-10 py-5 rounded-sm font-bold uppercase tracking-widest text-lg hover:bg-elite-dark hover:scale-105 transition-all shadow-2xl">
+                <i data-lucide="message-circle" class="w-6 h-6 text-elite-gold"></i>
+                Contáctame por WhatsApp
+            </a>
+            <p class="mt-6 text-black/60 text-sm font-bold">Cupos limitados para entrenamiento personalizado.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Cambiamos md:items-start por md:items-center para que todo se alinee al centro verticalmente -->
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                
+                <div class="flex flex-col items-center md:items-start w-full md:w-1/3">
+                    <img src="https://i.postimg.cc/50TJp3YH/Photoroom-20260416-233626.jpg" alt="Logo Kuys Elite" class="h-48 md:h-64 w-auto object-contain mb-4 rounded-xl shadow-2xl">
+                    <p class="text-gray-400 text-sm md:text-base font-medium max-w-[300px] text-center md:text-left mt-2">
+                        Forjando disciplina. Construyendo cuerpos funcionales.
+                    </p>
+                </div>
+
+                <div class="text-center md:text-left w-full md:w-1/3 md:flex md:flex-col md:items-center">
+                    <div>
+                        <h4 class="font-heading font-bold text-lg mb-4 text-white">CONTACTO</h4>
+                        <ul class="space-y-2 text-gray-400">
+                            <li class="flex items-center justify-center md:justify-start gap-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-elite-gold"></i> Ciudad Obregón, Sonora
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-2">
+                                <i data-lucide="smartphone" class="w-4 h-4 text-elite-gold"></i> +52 644 211 0034
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center md:text-left w-full md:w-1/3 md:flex md:flex-col md:items-end">
+                    <div>
+                        <h4 class="font-heading font-bold text-lg mb-4 text-white">SÍGUENOS</h4>
+                        <div class="flex gap-4 justify-center md:justify-start">
+                            <a href="https://www.instagram.com/clubkuyselite" target="_blank" class="group px-6 py-3 bg-elite-gray rounded-full flex items-center justify-center gap-3 hover:bg-white hover:text-black transition-all duration-300 font-bold shadow-lg border border-white/5">
+                                <svg class="w-6 h-6 transition-transform group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="url(#instagram-gradient)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <defs>
+                                        <linearGradient id="instagram-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#f09433" />
+                                            <stop offset="25%" stop-color="#e6683c" />
+                                            <stop offset="50%" stop-color="#dc2743" />
+                                            <stop offset="75%" stop-color="#cc2366" />
+                                            <stop offset="100%" stop-color="#bc1888" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                                <span class="tracking-wide">@clubkuyselite</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+                <p>&copy; 2024 Club Kuys Elite. Todos los derechos reservados.</p>
+                <p>Forjado con disciplina.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Lógica del Carrusel Dinámico (iPhone)
+        document.addEventListener('DOMContentLoaded', () => {
+            const slider = document.getElementById('phone-slider');
+            const indicators = document.querySelectorAll('#phone-indicators button');
+            if(slider && indicators.length > 0) {
+                let currentSlide = 0;
+                const totalSlides = indicators.length;
+
+                function goToSlide(index) {
+                    currentSlide = index;
+                    // Movemos el contenedor horizontalmente
+                    slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+                    
+                    // Actualizamos el color y tamaño de los puntitos
+                    indicators.forEach((ind, i) => {
+                        if (i === currentSlide) {
+                            ind.classList.remove('bg-white/40');
+                            ind.classList.add('bg-elite-gold', 'scale-125');
+                        } else {
+                            ind.classList.remove('bg-elite-gold', 'scale-125');
+                            ind.classList.add('bg-white/40');
+                        }
+                    });
+                }
+
+                // Cambiar imagen automáticamente cada 3.5 segundos
+                setInterval(() => {
+                    let nextSlide = (currentSlide + 1) % totalSlides;
+                    goToSlide(nextSlide);
+                }, 3500);
+
+                // Hacer que los puntitos sean clickeables
+                indicators.forEach((ind, index) => {
+                    ind.addEventListener('click', () => {
+                        goToSlide(index);
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
